@@ -20,9 +20,11 @@ public class Handlermapping {
     //参数列表
     private Class<?>[] parameterTypes;
 
+
     public String getUrl() {
         return url;
     }
+    
 
     public Handlermapping setUrl(String url) {
         this.url = url;
